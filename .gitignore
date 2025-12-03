@@ -1,0 +1,6 @@
+firebase_config.json
+.vs/
+bin/
+obj/
+*.user
+*.suo
